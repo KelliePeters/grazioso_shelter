@@ -1,5 +1,5 @@
-# client-server-development
-Full stack project using MongoDB, Python, Pymongo, and the Dash framework
+# Full stack project
+This project uses MongoDB, Python, Pymongo, Dash framework, and 
 
 ## How do you write programs that are maintainable, readable, and adaptable?
 
